@@ -1,0 +1,5 @@
+{
+  "name": "FreshFold Laundry Service",
+  "description": "A modern web application for managing and booking laundry services. Customers can schedule pickups, track their orders in real-time, and manage their accounts. Admins have a comprehensive dashboard to oversee operations, manage orders, customers, and pricing.",
+  "requestFramePermissions": []
+}
